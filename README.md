@@ -1,4 +1,4 @@
-# SDXL prompt experiments
+# AI image prompting with controlled SDXL seeds
 
 A text-to-image notebook explores prompt wording using SDXL Turbo and automatic device selection.
 
